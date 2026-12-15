@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- GR3-US BUILD v12 2026-12-14 -->
+<!-- GR3-US BUILD v13 2026-12-14 -->
 <title>Custom Karting Helmet | RACEMAX GR3 Snell SA2020 & FIA 8859</title>
 <meta name="description" content="Custom-painted RACEMAX GR3 karting helmet with Snell SA2020 and FIA 8859-2015 certification. Factory-painted before final assembly, sizes XS-XXL, US pre-order from $999.">
 <meta name="robots" content="index,follow">
@@ -558,7 +558,7 @@ document.getElementById('po-form').addEventListener('submit',function(e){
   const btn=form.querySelector('.submit');
   const lines=cart.map(i=>PRODUCTS[i.k].name+(i.size?' — Size '+i.size:'')+' — $'+PRODUCTS[i.k].price);
   const total=cart.reduce((s,i)=>s+PRODUCTS[i.k].price,0);
-  const orderRef='GR3-'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,8).toUpperCase();
+  const now=new Date(); const ymd=now.getFullYear()+String(now.getMonth()+1).padStart(2,'0')+String(now.getDate()).padStart(2,'0'); const orderRef='GR3-'+ymd+'-'+Math.random().toString(36).slice(2,8).toUpperCase();
   const payload={
     access_key:'7407b208-f393-4e2b-b115-0e8c52f2766e',
     subject:'GR3 order request '+orderRef+' — '+(fd.get('name')||''),
